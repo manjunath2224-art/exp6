@@ -1,7 +1,7 @@
 public class AppTest {
     public static void main(String[] args) {
-        int a = 112;
-        int b = 220;
+        int a = 68;
+        int b = 24;
         int sum = a + b;
 
         System.out.println("Testing Java Application.");
